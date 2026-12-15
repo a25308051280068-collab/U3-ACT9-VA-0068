@@ -50,3 +50,6 @@
 
 ## Fusion
 ![alt text](image-16.png)
+
+## Resultado de terminal
+![alt text](image-18.png)
